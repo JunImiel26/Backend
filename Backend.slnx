@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Cinema.Api/Cinema.Api.csproj" />
+  <Project Path="Cinema.Aplicattion/Cinema.Aplicattion.csproj" />
+  <Project Path="Cinema.Domain/Cinema.Domain.csproj" />
+  <Project Path="Cinema.Infrastucture/Cinema.Infrastucture.csproj" />
+</Solution>
